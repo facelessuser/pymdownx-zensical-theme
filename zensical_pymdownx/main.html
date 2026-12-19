@@ -26,7 +26,8 @@
   {% endif %}
 {% endblock %}
 
-{% set _ = config.update({'extra_javascript': ['assets/pymdownx-extras/extra-loader-DmNwrmaF.js'] + (config.extra_javascript | list)}) %}
 {% block scripts %}
+  {% set loader = {"path": "assets/pymdownx-extras/extra-loader-DmNwrmaF.js", "type": none} %}
+  {% set config = dict(config, extra_javascript=[loader] + config.extra_javascript) %}
   {{ super() }}
 {% endblock %}

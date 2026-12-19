@@ -26,7 +26,7 @@
   {% endif %}
 {% endblock %}
 
+{% set _ = config.extra_javascript.insert(0, 'assets/pymdownx-extras/extra-loader-DmNwrmaF.js') %}
 {% block scripts %}
-  <script src="{{ 'assets/pymdownx-extras/extra-loader-DmNwrmaF.js' | url }}"></script>
   {{ super() }}
 {% endblock %}

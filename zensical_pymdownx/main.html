@@ -6,11 +6,6 @@
   <link rel="stylesheet" href="{{ 'assets/pymdownx-extras/extra-28d567d065.css' | url }}">
 {% endblock %}
 
-{% block libs %}
-  {{ super() }}
-  <script src="{{ 'assets/pymdownx-extras/extra-loader-DmNwrmaF.js' | url }}"></script>
-{% endblock %}
-
 {% block announce %}{% include "announce.html" ignore missing %}{% endblock %}
 
 {% block content %}
@@ -29,4 +24,9 @@
     <hr>
   </footer>
   {% endif %}
+{% endblock %}
+
+{% block scripts %}
+  {{ super() }}
+  <script src="{{ 'assets/pymdownx-extras/extra-loader-DmNwrmaF.js' | url }}"></script>
 {% endblock %}

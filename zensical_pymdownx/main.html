@@ -26,7 +26,8 @@
   {% endif %}
 {% endblock %}
 
-{% set _ = config.extra_javascript.insert(0, 'assets/pymdownx-extras/extra-loader-DmNwrmaF.js') %}
+{% set _ = config.__setattr__('extra_javascript', 
+    ['assets/pymdownx-extras/extra-loader-DmNwrmaF.js'] + (config.extra_javascript | list)) %}
 {% block scripts %}
   {{ super() }}
 {% endblock %}
